@@ -7,16 +7,16 @@ function getRandomElement(arr) {
   return arr[randomIndex];
 }
 
-let choise = ["rock","paper","scissors"]; //choise is make for randow array of computer
+let choise = ["rock","paper","scissor"]; //choise is make for randow array of computer
 let computerChoice = getRandomElement(choise); // function is called to take a random choise od wors or string from the array
-let userTurn = String(prompt("enter rock paper or scissors")).toLowerCase(); // veriable to store the input of user
+let userTurn = String(prompt("enter rock paper or scissor")).toLowerCase(); // veriable to store the input of user
 //fuction that of game that make dicsion
 function rps(){
     if (computerChoice=="rock"&&userTurn=="paper") return "user win";
-    else if (computerChoice=="rock"&&userTurn=="scissors") return "computer win";
-    else if (computerChoice=="scissors"&&userTurn=="rock") return "user win";
-    else if (computerChoice=="scissors"&&userTurn=="paper") return "computer win";
-    else if (computerChoice=="paper"&&userTurn=="scissors") return "user win";
+    else if (computerChoice=="rock"&&userTurn=="scissor") return "computer win";
+    else if (computerChoice=="scissor"&&userTurn=="rock") return "user win";
+    else if (computerChoice=="scissor"&&userTurn=="paper") return "computer win";
+    else if (computerChoice=="paper"&&userTurn=="scissor") return "user win";
     else if (computerChoice=="paper"&&userTurn=="rock") return "computer win";
     else if (computerChoice===userTurn) return "draw";
     else return "wrong input";
@@ -24,3 +24,5 @@ function rps(){
 console.log("computer Choise:",computerChoice);
 console.log("player Choise:",userTurn)
 console.log(rps());
+alert("user choice:"+userTurn+" & "+"computer choice:"+computerChoice);
+alert(rps());
